@@ -1,6 +1,6 @@
 cask "opencode-office-os" do
-  version "1.0.1"
-  sha256 "ee42cfc5d904fe35a3c4621f4c95325af22184bdfc313475f1d7fc857db6f75e"
+  version "1.0.2"
+  sha256 "aea55357bd54a8d3e54b9605de18f38128ba1771b9e1abda0fea33654a1b40b6"
 
   url "https://github.com/kresohr/opencode-office-agents/releases/download/v#{version}/opencode-office-os-#{version}-arm64.dmg"
   name "OpenCode Office OS"
